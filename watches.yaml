@@ -19,9 +19,3 @@ watches:
   include: [9800x3d]
   category: islemci
   min_price: 13600
-- id: me-2
-  owner: me
-  query: Rtx 5080
-  include: [Rtx 5080]
-  category: ekran-karti
-  min_price: 88000

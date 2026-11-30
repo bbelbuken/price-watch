@@ -13,8 +13,3 @@ watches:
   include: [9070 xt]
   exclude: [laptop, notebook, bilgisayar, sistem, kasa]
   target: 58000
-- id: me-1
-  owner: me
-  query: Msi mag b850 tomahawk
-  include: [Msi mag b850 tomahawk]
-  category: anakart

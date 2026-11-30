@@ -13,3 +13,4 @@ watches:
   include: [9070 xt]
   exclude: [laptop, notebook, bilgisayar, sistem, kasa]
   target: 58000
+  top_n: 10

@@ -14,3 +14,9 @@ watches:
   exclude: [laptop, notebook, bilgisayar, sistem, kasa]
   target: 58000
   top_n: 10
+- id: me-1
+  owner: me
+  query: Moccamaster
+  include: [Moccamaster]
+  category: filtre-kahve-makinesi
+  min_price: 17800

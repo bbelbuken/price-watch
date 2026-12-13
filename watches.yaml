@@ -22,7 +22,7 @@ watches:
   category: filtre-kahve-makinesi
 - id: me-2
   owner: me
-  query: Samsung 990 pro
-  include: [Samsung 990 pro]
+  query: Samsung 990 Pro
+  include: [Samsung 990 Pro]
   category: ssd
   min_price: 16100
